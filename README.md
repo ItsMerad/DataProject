@@ -1,5 +1,12 @@
 # DataFlow Analytics Platform
 
+![Kafka](https://img.shields.io/badge/Kafka-7.5.0-black?style=for-the-badge&logo=apachekafka)
+![Flink](https://img.shields.io/badge/Flink-1.17.0-E6522C?style=for-the-badge&logo=apacheflink&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark-3.5.0-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Hadoop](https://img.shields.io/badge/HDFS-3.2.1-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
+![Hive](https://img.shields.io/badge/Hive-3.x-FDE01A?style=for-the-badge&logo=apachehive&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
 Büyük veri işleme ve analizi için kapsamlı bir platform. Gerçek zamanlı streaming ve toplu analiz yetenekleri sunarak herhangi bir veri kaynağından gelen verileri işlemenize ve analiz etmenize olanak sağlar.
 
 ## 📊 Proje Özeti
